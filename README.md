@@ -1,5 +1,7 @@
 # Sanjay Trading Pvt. Ltd. — B2B Haldiram's Wholesale Ordering Platform
 
+**Live Website:** [https://sanjay-trading-b2b.vercel.app/](https://sanjay-trading-b2b.vercel.app/)
+
 A comprehensive, production-grade B2B wholesale ordering and distribution web application built for **Sanjay Trading Pvt. Ltd.**, a Raipur-based super-stockist and wholesale distributor of **Haldiram's** packaged food products.
 
 The platform connects retail shop owners (Kirana stores, daily needs, supermarkets, and sweet shops across Raipur) with the central wholesaler, facilitating full catalog browsing, carton & case-pack ordering, dynamic delivery scheduling, instant UPI / COD payments, and downloadable GST Tax Invoices — while empowering the admin operations team with live dispatch control, manual overrides, price updating, and financial analytics.
@@ -66,7 +68,7 @@ npm install
 ```bash
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000) in your web browser.
+Visit the live deployed website at [https://sanjay-trading-b2b.vercel.app/](https://sanjay-trading-b2b.vercel.app/).
 
 ### 3. Build for Production
 ```bash
