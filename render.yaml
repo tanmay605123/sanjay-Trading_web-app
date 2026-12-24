@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sanjay-trading-b2b
+    runtime: node
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    healthCheckPath: /
+    disk:
+      name: store-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
